@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Fracas
+Comment=Casse-briques a deux boutons
+Icon=fracas
+Exec=/usr/bin/fracas
+
+[X-Sailjail]
+Sandboxing=Disabled
